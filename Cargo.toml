@@ -1,6 +1,6 @@
 [package]
 name = "id_vfiles"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Industrial <tom.wieland@gmail.com>"]
 description = "A declarative file linker: places NixOS-declared user files atomically, owns them through a manifest, removes what it owned, and reports hand edits instead of clobbering them"
