@@ -18,8 +18,8 @@ build = "build.rs"
 [dependencies]
 # One id_effect version per build (types do not unify): pinned exactly, like
 # every other rust/tools consumer.
-id_effect = "=0.14.0"
-id_effect_cli = "=0.14.0"
+id_effect = "=0.13.0"
+id_effect_cli = "=0.13.0"
 # The spec (written by the NixOS module), the manifest and the report.
 serde_json = "1"
 # Content fingerprints of copied files.
